@@ -63,8 +63,8 @@ Public transport in Kigali is a daily source of uncertainty. Commuters do not kn
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-org>/hanobus.git
-cd hanobus
+git clone https://github.com/Gacaca6/hanobusappdev.git
+cd hanobusappdev
 
 # 2. Install dependencies
 npm install
